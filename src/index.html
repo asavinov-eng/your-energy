@@ -1,23 +1,95 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Vanilla App Template</title>
-    <link rel="stylesheet" href="./css/styles.css" />
-  </head>
-  <body>
-    <load src="./partials/header.html" icon-path="img/sprite.svg#logo" />
+<head>
+<meta charset="UTF-8">
+<title>Your Energy</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <main>
-      <!-- Loads the specified .html file -->
-      <load src="./partials/vite-promo.html" />
-      <load src="./partials/badges.html" />
-    </main>
+<style>
 
-    <load src="./partials/footer.html" />
+body{
+font-family:Arial;
+padding:20px;
+}
 
-    <script type="module" src="./main.js"></script>
-  </body>
+button{
+margin:5px;
+padding:6px 10px;
+cursor:pointer;
+}
+
+.card{
+border:1px solid #ccc;
+padding:10px;
+margin:10px 0;
+}
+
+#modal{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.6);
+display:none;
+align-items:center;
+justify-content:center;
+}
+
+#modalContent{
+background:white;
+padding:20px;
+max-width:400px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>Filters</h2>
+
+<div id="filters">
+
+<button data-filter="Muscles">Muscles</button>
+<button data-filter="Body parts">Body parts</button>
+<button data-filter="Equipment">Equipment</button>
+
+</div>
+
+<ul id="categories"></ul>
+
+
+<h2>Exercises</h2>
+
+<div id="exercises"></div>
+
+<div id="pagination"></div>
+
+
+<div id="modal">
+
+<div id="modalContent">
+
+<button id="closeModal">Close</button>
+
+<h3 id="mTitle"></h3>
+
+<p id="mTarget"></p>
+
+<p id="mBody"></p>
+
+<p id="mEquip"></p>
+
+<p id="mDesc"></p>
+
+</div>
+
+</div>
+
+
+<script type="module" src="./main.js"></script>
+
+</body>
 </html>
